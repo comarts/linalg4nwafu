@@ -8,11 +8,11 @@ authors = [
 ]
 requires-python = ">=3.13.9"
 dependencies = [
-    "ipykernel>=7.3.0",
-    "networkx>=3.6.1",
-    "scikit-learn>=1.9.0",
-    "scipy>=1.18.0",
-    "sympy>=1.14.0",
+    "ipykernel",
+    "networkx",
+    "scikit-learn",
+    "scipy",
+    "sympy",
 ]
 
 [project.scripts]
